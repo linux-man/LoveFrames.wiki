@@ -12,18 +12,12 @@ Called every time the object becomes checked or unchecked
 > Arguments passed: self [object], checked [boolean]
 
 ```lua
-local frame = loveframes.Create("frame")
-frame:SetName("Checkbox")
-frame:SetHeight(85)
-frame:CenterWithinArea(unpack(demo.centerarea))
-         
-local checkbox1 = loveframes.Create("checkbox", frame)
-checkbox1:SetText("Checkbox 1")
-checkbox1:SetPos(5, 30)
-         
-local checkbox2 = loveframes.Create("checkbox", frame)
-checkbox2:SetText("Checkbox 2")
-checkbox2:SetPos(5, 60)
+local checkbox = loveframes.Create("checkbox")
+checkbox:SetText("Checkbox")
+checkbox:SetPos(5, 30)
+checkbox.OnChanged = function(object, value)
+    print(value)
+end
 ```
 
 # Methods
