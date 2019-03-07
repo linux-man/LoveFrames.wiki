@@ -7,8 +7,8 @@
 
 # Internal Libraries
 * [[Skins|skins.lua]]
-* [[Templates|Template (library)]]
-* [[Util|Util (library)]]
+* [[Templates|templates.lua]]
+* [[Utils|utils.lua]]
 
 # Objects (Standard)
 * [[Base|(API) Base]]
