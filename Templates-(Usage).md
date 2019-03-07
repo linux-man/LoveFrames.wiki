@@ -17,7 +17,7 @@ template.properties["button"] =
 }
  
 -- register the template
-loveframes.templates.Register(template)
+loveframes.RegisterTemplate(template)
 ```
 
 The above template example would give every new button object a width of 200 pixels and a height of 50 pixels.
@@ -47,6 +47,6 @@ template.properties["*"] = {x = 10, y = 10}
 After you have finished adding properties to your template, the last thing to do is to register the template with Love Frames. This can be done by calling the function `loveframes.templates.Register` and specifying your template as an argument. Below is an example of how to do this:
 
 ```lua
-loveframes.templates.Register(template)
+loveframes.RegisterTemplate(template)
 ```
 After you've setup your template to be registered the last thing that you need to do is make sure that your template file is within the Love Frames templates directory. This directory can be found at: `path/to/loveframes/templates`. After you have done that, your template should load correctly into Love Frames.
