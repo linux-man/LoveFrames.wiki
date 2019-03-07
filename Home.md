@@ -6,7 +6,7 @@
 * [[FAQ]]
 
 # Internal Libraries
-* [[Skins|Skin (library)]]
+* [[Skins|skins.lua]]
 * [[Templates|Template (library)]]
 * [[Util|Util (library)]]
 
