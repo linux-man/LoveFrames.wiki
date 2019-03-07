@@ -1,5 +1,5 @@
 # Information
-The Love Frames skins.lua houses functions that relate to skin files.
+Love Frames skins.lua houses functions that relate to skin files.
 
 #Functions
 ## Register
