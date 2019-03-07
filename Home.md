@@ -4,6 +4,7 @@
 * [[Skins|Skins (Usage)]]
 * [[Templates|Templates (Usage)]]
 * [[FAQ]]
+* [[Custom Objects]]
 
 # Internal Libraries
 * [[Skins|skins.lua]]
