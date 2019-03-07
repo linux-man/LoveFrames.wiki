@@ -1,6 +1,6 @@
 # Information
 
-Love Frames utils.lua houses various functions, most of which are meant for internal use by Love Frames only.
+Love Frames utils.lua houses various functions, most of which are meant for internal use.
 
 # Functions
 
