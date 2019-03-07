@@ -81,3 +81,5 @@ Gets whether or not the object is enabled
 ```lua
 local enabled = object:GetEnabled()
 ```
+## More Info
+For an example of Button Group and Buttons with image (not Image Button) see https://github.com/linux-man/LoveFrames/blob/master/demo/examples/buttongroup.lua
