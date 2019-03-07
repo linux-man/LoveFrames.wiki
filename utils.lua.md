@@ -1,6 +1,6 @@
 # Information
 
-The Love Frames util library houses various functions, most of which are meant for internal use by Love Frames only.
+Love Frames utils.lua houses various functions, most of which are meant for internal use by Love Frames only.
 
 # Functions
 
@@ -8,7 +8,7 @@ The Love Frames util library houses various functions, most of which are meant f
 Sets the active skin
 
 ```lua
-loveframes.util.SetActiveSkin(name[string])
+loveframes.SetActiveSkin(name[string])
 ```
 
 ## GetActiveSkin
@@ -17,7 +17,7 @@ Gets the active skin
 > Returns 1 value: active skin [string]
 
 ```lua
-local activeskin = loveframes.util.GetActiveSkin()
+local activeskin = loveframes.GetActiveSkin()
 ```
 
 ## BoundingBox
@@ -28,7 +28,7 @@ Used to check for collisions of two rectangles
 > Returns 1 value: collision [boolean] 
 
 ```lua
-local col = loveframes.util.BoundingBox(x1, x2, y1, y2, w1, w2, h1, h2)
+local col = loveframes.BoundingBox(x1, x2, y1, y2, w1, w2, h1, h2)
 ```
 
 ## GetCollisions
@@ -36,7 +36,7 @@ Get what objects the mouse cursor is colliding with
 > Returns 1 value: objects [table]
 
 ```lua
-local cols = loveframes.util.GetCollisions(object, t)
+local cols = loveframes.GetCollisions(object, t)
 ```
 
 ## GetAllObjects
@@ -45,7 +45,7 @@ Gets all active Love Frames objects
 > Returns 1 value: objects [table]
 
 ```lua
-local objects = loveframes.util.GetAllObjects(object, t)
+local objects = loveframes.GetAllObjects(object, t)
 ```
 
 ## GetDirectoryContents
@@ -54,7 +54,7 @@ Gets the contents of a directory recursively
 > Returns 1 value: directory contents [table]
 
 ```lua
-local contents = loveframes.util.GetDirectoryContents(dir, t)
+local contents = loveframes.GetDirectoryContents(dir, t)
 ```
 
 ## Round
@@ -65,7 +65,7 @@ Used to round numbers
 > Returns 1 value: rounded number [number] 
 
 ```lua
-local roundednumber = loveframes.util.Round(num, idp)
+local roundednumber = loveframes.Round(num, idp)
 ```
 
 ## SplitString
@@ -76,14 +76,14 @@ Splits a string into a table by the given pattern
 > Returns 1 value: table [table] 
 
 ```lua
-local table = loveframes.util.SplitString(str, pat)
+local table = loveframes.SplitString(str, pat)
 ```
 
 ## RemoveAll
 Removes all active Love Frames objects
 
 ```lua
-loveframes.util.RemoveAll()
+loveframes.RemoveAll()
 ```
 
 ## TableHasKey
@@ -91,14 +91,14 @@ Checks to see if a table has a specific key
 > Returns 1 value: haskey [boolean]
 
 ```lua
-local haskey = loveframes.util.TableHasKey(table, key)
+local haskey = loveframes.TableHasKey(table, key)
 ```
 
 ## Error
 Displays an error message as a Love Frames error
 
 ```lua
-loveframes.util.Error(message)
+loveframes.Error(message)
 ```
 
 ## GetCollisionCount
@@ -106,7 +106,7 @@ Gets the total number Love Frames objects colliding with the mouse
 > Returns 1 value: collisioncount [number]
 
 ```lua
-local colcount = loveframes.util.GetCollisionCount()
+local colcount = loveframes.GetCollisionCount()
 ```
 
 ## GetHover
@@ -114,7 +114,7 @@ Returns true if the mouse is colliding with a visible Love Frames objetct, false
 > Returns 1 value: hover [boolean]
 
 ```lua
-local hover = loveframes.util.GetHover()
+local hover = loveframes.GetHover()
 ```
 ## RectangleCollisionCheck
 Checks for collisions between two rectangles 
@@ -122,7 +122,7 @@ Checks for collisions between two rectangles
 > Returns 1 value: collision [boolean]
 
 ```lua
-local col = loveframes.util.RectangleCollisionCheck(rect1[table], rect2[table])
+local col = loveframes.RectangleCollisionCheck(rect1[table], rect2[table])
 ```
 ## DeepCopy
 Copies a table 
@@ -130,5 +130,5 @@ Copies a table
 > Returns 1 value: newtable [table]
 
 ```lua
-local newtable = loveframes.util.DeepCopy(original_table[table])
+local newtable = loveframes.DeepCopy(original_table[table])
 ```
