@@ -33,7 +33,7 @@ Each object will pass itself to its drawing function as an argument. This allows
 
 After you are done creating all of your skin's drawing functions, you will need to end the `skin.lua` file with this piece of code:
 ```lua
-loveframes.skins.Register(skin)
+loveframes.RegisterSkin(skin)
 ```
 
 A skin can also create a table of images within it's folder for easier use withing drawing functions. If you create an images folder within a skin's folder, any images you put in that folder will be added to the skins images table. These images can be access like this:
@@ -52,7 +52,7 @@ So essentialy, any image within the skin's images folder can be accessed via `sk
 When an object is created its active skin is set to the current Löve Frames active skin. The Löve Frames active skin can be changed from within `init.lua`. All you need to do is change `loveframes.config["ACTIVESKIN"]` to the name of whatever skin you want to use. If you want to change the active skin withou reloading your project you can do this:
 
 ```lua
-loveframe.util.SetActiveSkin("SKINNAME")
+loveframe.SetActiveSkin("SKINNAME")
 ```
 
 Doing this will change the active skin. If you only want to change the skin of one object you can do so like this:
