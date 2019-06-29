@@ -107,8 +107,6 @@ local w, h = object:GetColumnSize()
 ```
 
 ## SetMaxColorIndex
-Gets the width and height of a column 
-
 This is used to specify how many color alternations rows should have. Each row that is added to the object will have a higher color index than the previous row. When it reaches the max color index the color alternator will start at 1 again. These color index ids will be accessible via the column list row drawing function, making it easier to have multicolored rows.
 
 ```lua
