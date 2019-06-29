@@ -98,7 +98,7 @@ object:AddRow(...[string or number])
 ```
 
 ## GetColumnSize
-Adds a row to the object 
+Gets the width and height of a column 
 
 > Returns 2 values: column width [number], column height [number]
 
