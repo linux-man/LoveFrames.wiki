@@ -5,13 +5,20 @@ The panel object has nothing unique about it. It is simply meant to be a parent 
 # Example Use
 
 ```lua
-local frame = loveframes.Create("frame")
-frame:SetName("Panel")
-frame:SetSize(210, 85)
-frame:CenterWithinArea(unpack(demo.centerarea))
-     
-local panel = loveframes.Create("panel", frame)
-panel:SetPos(5, 30)
+function love.load()
+    loveframes = require("loveframes")
+
+    local panel = loveframes.Create("panel")
+    panel:SetPos(5, 5)
+end
+
+function love.update(dt)
+    loveframes.update(dt)
+end
+
+function love.draw()
+    loveframes.draw()
+end
 ```
 
 # Event Callbacks
