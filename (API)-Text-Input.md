@@ -61,7 +61,7 @@ function love.keyreleased(key)
 end
 
 function love.textinput(text)
-	loveframes.textinput(text)
+    loveframes.textinput(text)
 end
 ```
 
