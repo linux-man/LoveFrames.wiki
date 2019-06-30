@@ -5,15 +5,31 @@ The image button object is pretty much the same as the button object except it c
 # Example Use
 
 ```lua
-local frame = loveframes.Create("frame")
-frame:SetName("Image Button")
-frame:SetSize(138, 163)
-frame:CenterWithinArea(unpack(demo.centerarea))
-         
-local imagebutton = loveframes.Create("imagebutton", frame)
-imagebutton:SetImage("resources/images/carlsagan.png")
-imagebutton:SetPos(5, 30)
-imagebutton:SizeToImage()
+function love.load()
+    loveframes = require("loveframes")
+
+    local imagebutton = loveframes.Create("imagebutton")
+    imagebutton:SetImage("magic.jpg")
+    imagebutton:SizeToImage()
+    imagebutton:SetText("CLICK THE IMAGE")
+    imagebutton:CenterWithinArea(0, 0, love.graphics.getDimensions())
+end
+
+function love.update(dt)
+    loveframes.update(dt)
+end
+
+function love.draw()
+    loveframes.draw()
+end
+
+function love.mousepressed(x, y, button)
+    loveframes.mousepressed(x, y, button)
+end
+
+function love.mousereleased(x, y, button)
+    loveframes.mousereleased(x, y, button)
+end
 ```
 
 # Event Callbacks
