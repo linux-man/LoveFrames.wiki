@@ -1,5 +1,3 @@
-# **This page needs review**
-
 Creating your own custom objects and loading them into Love Frames is quite a simple process. Just follow the steps below.
 
 ## Setting Up
@@ -11,6 +9,9 @@ To create a custom object to use within Love Frames, you first need create a Lua
 To actually create the custom object and have it registered with Love Frames, you need to call `loveframes.NewObject` from within the Lua file that you have created. `loveframes.NewObject` takes 3 arguments. The first argument is a unique id for the object which will be used to create the object with `loveframes.Create`. The second argument is a unique name for the object which will be used by middleclass to actually create the object. The third argument is an optional boolean that specifies whether or not the object should be derrived from the Love Frames base object. When you call `loveframes.NewObject`, it will return the object that it has just created, allowing you to assign custom properties and methods to the object. Below is an example of what a basic custom object might look like:
 
 ```lua
+return function(loveframes)
+---------- module start ----------
+
 local newobject = loveframes.NewObject("customobject", "loveframes_object_custom", true)
 
 function newobject:initialize()
@@ -47,8 +48,10 @@ function newobject:update(dt)
 
     self:CheckHover()
 
-    for k, v in ipairs(children) do
-        v:update(dt)
+    if children ~= nil then
+        for k, v in ipairs(children) do
+            v:update(dt)
+        end
     end
 
     if update then
@@ -90,8 +93,21 @@ function newobject:draw()
     end
 
     -- loop through the object's children and draw them
-    for k, v in ipairs(children) do
-        v:draw()
+    if children ~= nil then
+        for k, v in ipairs(children) do
+            v:draw()
+        end
     end
+end
+
+---------- module end ----------
+end
+```
+Now you can call the new object:
+
+```lua
+function love.load()
+    local co = loveframes.Create("customobject")
+    co:SetSize(300, 300)
 end
 ```
