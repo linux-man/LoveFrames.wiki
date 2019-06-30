@@ -4,36 +4,55 @@ The frame object is a mouse-moveable object meant to serve as a base parent for 
 
 ## Example Use
 ```lua
-local frame = loveframes.Create("frame")
-frame:SetName("Frame")
-frame:CenterWithinArea(unpack(demo.centerarea))
-frame:SetIcon("resources/images/application.png")
-frame:SetDockable(true)
-         
-local text = loveframes.Create("text", frame)
-text:SetText("This is an example frame.")
-text.Update = function(object, dt)
-    object:CenterX()
-    object:SetY(40)
-end
-         
-local button = loveframes.Create("button", frame)
-button:SetText("Modal")
-button:SetWidth(100)
-button:Center()
-button.Update = function(object, dt)
-    local modal = object:GetParent():GetModal()
-    if modal then
-        object:SetText("Remove Modal")
-        object.OnClick = function()
-            object:GetParent():SetModal(false)
-        end
-    else
-        object:SetText("Set Modal")
-        object.OnClick = function()
-            object:GetParent():SetModal(true)
+function love.load()
+    loveframes = require("loveframes")
+
+    local frame = loveframes.Create("frame")
+    frame:SetName("Frame")
+    frame:CenterWithinArea(0, 0, love.graphics.getDimensions())
+    frame:SetDockable(true)
+
+    local text = loveframes.Create("text", frame)
+    text:SetText("This is an example frame.")
+    text.Update = function(object, dt)
+        object:CenterX()
+        object:SetY(40)
+    end
+
+    local button = loveframes.Create("button", frame)
+    button:SetText("Modal")
+    button:SetWidth(100)
+    button:Center()
+    button.Update = function(object, dt)
+        local modal = object:GetParent():GetModal()
+        if modal then
+            object:SetText("Remove Modal")
+            object.OnClick = function()
+                object:GetParent():SetModal(false)
+            end
+        else
+            object:SetText("Set Modal")
+            object.OnClick = function()
+                object:GetParent():SetModal(true)
+            end
         end
     end
+end
+
+function love.update(dt)
+    loveframes.update(dt)
+end
+
+function love.draw()
+    loveframes.draw()
+end
+
+function love.mousepressed(x, y, button)
+    loveframes.mousepressed(x, y, button)
+end
+
+function love.mousereleased(x, y, button)
+    loveframes.mousereleased(x, y, button)
 end
 ```
 
