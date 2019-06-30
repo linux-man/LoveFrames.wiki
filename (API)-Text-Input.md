@@ -4,43 +4,64 @@ The text input object receives text from the user via keyboard. The text input o
 ## Example Use
 
 ```lua
-local frame = loveframes.Create("frame")
-frame:SetName("Text Input")
-frame:SetSize(500, 90)
-frame:CenterWithinArea(unpack(demo.centerarea))
-     
-local textinput = loveframes.Create("textinput", frame)
-textinput:SetPos(5, 30)
-textinput:SetWidth(490)
-textinput.OnEnter = function(object)
-    if not textinput.multiline then
-        object:Clear()
+function love.load()
+    loveframes = require("loveframes")
+
+    local textinput = loveframes.Create("textinput")
+    textinput:SetPos(5, 30)
+    textinput:SetWidth(490)
+    textinput:SetFont(love.graphics.newFont(12))
+    textinput.OnEnter = function(object)
+        if not textinput.multiline then
+            object:Clear()
+        end
+    end
+
+    local togglebutton = loveframes.Create("button")
+    togglebutton:SetPos(5, 60)
+    togglebutton:SetWidth(490)
+    togglebutton:SetText("Toggle Multiline")
+    togglebutton.OnClick = function(object)
+        if textinput.multiline then
+            togglebutton:SetPos(5, 60)
+            textinput:SetMultiline(false)
+            textinput:SetHeight(25)
+            textinput:SetText("")
+        else
+            togglebutton:SetPos(5, 335)
+            textinput:SetMultiline(true)
+            textinput:SetHeight(300)
+            textinput:SetText("")
+        end
     end
 end
-textinput:SetFont(love.graphics.newFont(12))
-         
-local togglebutton = loveframes.Create("button", frame)
-togglebutton:SetPos(5, 60)
-togglebutton:SetWidth(490)
-togglebutton:SetText("Toggle Multiline")
-togglebutton.OnClick = function(object)
-    if textinput.multiline then
-        frame:SetHeight(90)
-        frame:Center()
-        togglebutton:SetPos(5, 60)
-        textinput:SetMultiline(false)
-        textinput:SetHeight(25)
-        textinput:SetText("")
-        frame:CenterWithinArea(unpack(demo.centerarea))
-    else
-        frame:SetHeight(365)
-        frame:Center()
-        togglebutton:SetPos(5, 335)
-        textinput:SetMultiline(true)
-        textinput:SetHeight(300)
-        textinput:SetText("")
-        frame:CenterWithinArea(unpack(demo.centerarea))
-    end
+
+function love.update(dt)
+    loveframes.update(dt)
+end
+
+function love.draw()
+    loveframes.draw()
+end
+
+function love.mousepressed(x, y, button)
+    loveframes.mousepressed(x, y, button)
+end
+
+function love.mousereleased(x, y, button)
+    loveframes.mousereleased(x, y, button)
+end
+
+function love.keypressed(key, unicode)
+    loveframes.keypressed(key, unicode)
+end
+
+function love.keyreleased(key)
+    loveframes.keyreleased(key)
+end
+
+function love.textinput(text)
+	loveframes.textinput(text)
 end
 ```
 
