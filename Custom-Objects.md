@@ -83,9 +83,9 @@ function newobject:draw()
     if draw then
         draw(self)
     else
-        love.graphics.setColor(255, 255, 255, 255)
+        love.graphics.setColor(1, 1, 1)
         love.graphics.rectangle("fill", x, y, width, height)
-        love.graphics.setColor(0, 0, 0, 255)
+        love.graphics.setColor(0, 0, 0)
         love.graphics.print(text, x + 5, y + 5)
     end
 
