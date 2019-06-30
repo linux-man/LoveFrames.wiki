@@ -3,22 +3,38 @@ The button object functions much like a button you would see in a modern day GUI
 
 ## Example Use
 ```lua
-local frame = loveframes.Create("frame")
-frame:SetName("Button")
-frame:CenterWithinArea(unpack(demo.centerarea))
+function love.load()
+    loveframes = require("loveframes")
          
-local button = loveframes.Create("button", frame)
-button:SetWidth(200)
-button:SetText("Button")
-button:Center()
-button.OnClick = function(object, x, y)
-    object:SetText("You clicked the button!")
+    local button = loveframes.Create("button")
+    button:SetWidth(200)
+    button:SetText("Button")
+    button:Center()
+    button.OnClick = function(object, x, y)
+        object:SetText("You clicked the button!")
+    end
+    button.OnMouseEnter = function(object)
+        object:SetText("The mouse entered the button.")
+    end
+    button.OnMouseExit = function(object)
+        object:SetText("The mouse exited the button.")
+    end
 end
-button.OnMouseEnter = function(object)
-    object:SetText("The mouse entered the button.")
+
+function love.update(dt)
+    loveframes.update(dt)
 end
-button.OnMouseExit = function(object)
-    object:SetText("The mouse exited the button.")
+
+function love.draw()
+    loveframes.draw()
+end
+
+function love.mousepressed(x, y, button)
+    loveframes.mousepressed(x, y, button)
+end
+
+function love.mousereleased(x, y, button)
+    loveframes.mousereleased(x, y, button)
 end
 ```
 
