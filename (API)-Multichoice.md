@@ -3,16 +3,31 @@ The multichoice object is a dropdown list.
 
 ## Example Use
 ```lua
-local frame = loveframes.Create("frame")
-frame:SetName("Multichoice")
-frame:SetSize(210, 60)
-frame:CenterWithinArea(unpack(demo.centerarea))
-         
-local multichoice = loveframes.Create("multichoice", frame)
-multichoice:SetPos(5, 30)
-         
-for i=1, 10 do
-    multichoice:AddChoice(i)
+function love.load()
+    loveframes = require("loveframes")
+
+    local multichoice = loveframes.Create("multichoice")
+    multichoice:SetPos(5, 5)
+
+    for i=1, 10 do
+        multichoice:AddChoice(i)
+    end
+end
+
+function love.update(dt)
+    loveframes.update(dt)
+end
+
+function love.draw()
+    loveframes.draw()
+end
+
+function love.mousepressed(x, y, button)
+    loveframes.mousepressed(x, y, button)
+end
+
+function love.mousereleased(x, y, button)
+    loveframes.mousereleased(x, y, button)
 end
 ```
 
