@@ -76,7 +76,7 @@ Called when the object is being drawn on the screen.
 ```lua
 local panel = loveframes.Create("panel")
 panel.Draw = function(object)
-    love.graphics.setColor(255, 255, 255, 255)
+    love.graphics.setColor(1, 1, 1)
     love.graphics.rectangle("fill", object:GetX(), object:GetY(), object:GetWidth(), object:GetHeight())
 end
 ```
