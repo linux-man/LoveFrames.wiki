@@ -13,6 +13,8 @@ local loremipsum =
 function love.load()
     loveframes = require("loveframes")
 
+    love.graphics.setBackgroundColor(1, 1, 1)
+
     local fonts = {}
     for i=10, 30 do
         fonts[i] = love.graphics.newFont(i)
@@ -58,7 +60,6 @@ function love.update(dt)
 end
 
 function love.draw()
-    love.graphics.setBackgroundColor(1, 1, 1)
     loveframes.draw()
 end
 
