@@ -7,7 +7,7 @@ The `numberbox` object allows the user to input a number into a textinput. It al
 function love.load()
     loveframes = require("loveframes")
 
-    local numberbox = loveframes.Create("numberbox", frame)
+    local numberbox = loveframes.Create("numberbox")
     numberbox:SetPos(5, 5)
     numberbox:SetSize(200, 25)
 end
