@@ -3,29 +3,39 @@ The tabs object functions a lot like the tabs you would find in an internet brow
 
 # Example Use
 ```lua
-local frame = loveframes.Create("frame")
-frame:SetName("Tabs")
-frame:SetSize(500, 300)
-frame:CenterWithinArea(unpack(demo.centerarea))
-         
-local tabs = loveframes.Create("tabs", frame)
-tabs:SetPos(5, 30)
-tabs:SetSize(490, 265)
-         
-local images = {"accept.png", "add.png", "application.png", "building.png", "bin.png", "database.png", "box.png", "brick.png"}
-         
-for i=1, 20 do
-    local image = "resources/images/" .. images[math.random(1, #images)]
-    local panel = loveframes.Create("panel")
-    panel.Draw = function()
+function love.load()
+    loveframes = require("loveframes")
+
+    local tabs = loveframes.Create("tabs")
+    tabs:SetPos(30, 30)
+    tabs:SetSize(490, 265)
+
+    for i=1, 20 do
+        local panel = loveframes.Create("panel")
+        local text1 = loveframes.Create("text", panel)
+        text1:SetText("Tab " ..i)
+        text1:SetAlwaysUpdate(true)
+        text1.Update = function(object, dt)
+            object:Center()
+        end
+        tabs:AddTab("Tab " ..i, panel, "Tab " ..i)
     end
-    local text1 = loveframes.Create("text", panel)
-    text1:SetText("Tab " ..i)
-    text1:SetAlwaysUpdate(true)
-    text1.Update = function(object, dt)
-        object:Center()
-    end
-    tabs:AddTab("Tab " ..i, panel, "Tab " ..i, image)
+end
+
+function love.update(dt)
+    loveframes.update(dt)
+end
+
+function love.draw()
+    loveframes.draw()
+end
+
+function love.mousepressed(x, y, button)
+    loveframes.mousepressed(x, y, button)
+end
+
+function love.mousereleased(x, y, button)
+    loveframes.mousereleased(x, y, button)
 end
 ```
 
