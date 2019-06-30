@@ -85,7 +85,7 @@ Gets the object's static y position
 local sy = object:GetStaticY()
 ```
 
-### Center
+## Center
 Center's the object in the center of it's parent both vertically and horizontally
 
 ```lua
