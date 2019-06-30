@@ -5,7 +5,7 @@ The `base` object is the base parent of all Löve Frames objects. The `base` obj
 
 # Methods
 
-##SetPos
+## SetPos
 Sets the object's position
 
 > Note: If "true" is specified as a second argument then the object will be centered at the given position
