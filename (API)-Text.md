@@ -16,15 +16,15 @@ list:SetSpacing(5)
      
 local text1 = loveframes.Create("text")
 text1:SetText(loremipsum)
-text1:SetShadowColor(200, 200, 200, 255)
+text1:SetShadowColor(0.784, 0.784, 0.784, 1)
 list:AddItem(text1)
      
 local colortext = {}
 for i=1, 150 do
-    local r = math.random(0, 255)
-    local g = math.random(0, 255)
-    local b = math.random(0, 255)
-    table.insert(colortext, {r, g, b, 255})
+    local r = math.random()
+    local g = math.random()
+    local b = math.random()
+    table.insert(colortext, {r, g, b, 1})
     table.insert(colortext, math.random(1, 1000) .. " ")
 end
      
@@ -54,7 +54,7 @@ The text object allows the user to specify color formatted text within a table a
 Below is an example of how to color format text with the text object:
 
 ```lua
-local text = {{255, 0, 0, 255}, "Red ", {0, 255, 0, 255}, "Green ", {0, 0, 255, 255}, "Blue"}
+local text = {{1, 0, 0, 1}, "Red ", {0, 1, 0, 1}, "Green ", {0, 0, 1, 1}, "Blue"}
 object:SetText(text)
 ```
 
