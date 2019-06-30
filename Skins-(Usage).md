@@ -24,7 +24,7 @@ Here is an example of what one of these functions would look like:
 
 ```lua
 function DrawFrame(object)
-    love.graphics.setColor(255, 255, 255, 255)
+    love.graphics.setColor(1, 1, 1)
     love.graphics.rectangle("fill", object:GetX(), object:GetY(), object:GetWidth(), object:GetHeight())
 end
 ```
@@ -40,7 +40,7 @@ A skin can also create a table of images within it's folder for easier use withi
 
 ```lua
 function DrawFrame(object)
-    love.graphics.setColor(255, 255, 255, 255)
+    love.graphics.setColor(1, 1, 1)
     love.graphics.rectangle("fill", object:GetX(), object:GetY(), object:GetWidth(), object:GetHeight())
     love.graphics.draw(skin.images["imagename.png"], 5, 5)
 end
