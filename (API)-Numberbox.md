@@ -4,14 +4,29 @@ The `numberbox` object allows the user to input a number into a textinput. It al
 # Example Use
 
 ```lua
-local frame = loveframes.Create("frame")
-frame:SetName("Numberbox")
-frame:SetSize(210, 60)
-frame:CenterWithinArea(unpack(demo.centerarea))
-         
-local numberbox = loveframes.Create("numberbox", frame)
-numberbox:SetPos(5, 30)
-numberbox:SetSize(200, 25)
+function love.load()
+    loveframes = require("loveframes")
+
+    local numberbox = loveframes.Create("numberbox", frame)
+    numberbox:SetPos(5, 5)
+    numberbox:SetSize(200, 25)
+end
+
+function love.update(dt)
+    loveframes.update(dt)
+end
+
+function love.draw()
+    loveframes.draw()
+end
+
+function love.mousepressed(x, y, button)
+    loveframes.mousepressed(x, y, button)
+end
+
+function love.mousereleased(x, y, button)
+    loveframes.mousereleased(x, y, button)
+end
 ```
 
 # Event Callbacks
