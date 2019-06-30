@@ -3,9 +3,39 @@ The collapsible category object can is essentially a panel that can be opened or
 ## Example Use
 
 ```lua
-local panel = loveframes.Create("panel")
-local colcat = loveframes.Create("collapsiblecategory")
-colcat:SetObject(panel)
+function love.load()
+    loveframes = require("loveframes")
+
+    local panel = loveframes.Create("panel")
+    panel:SetHeight(230)
+
+    local text = loveframes.Create("text", panel)
+    text:SetText("Collapsible Category")
+
+    local collapsiblecategory = loveframes.Create("collapsiblecategory")
+    collapsiblecategory:SetPos(5, 30)
+    collapsiblecategory:SetSize(490, 265)
+    collapsiblecategory:SetText("Category 1")
+    collapsiblecategory:SetObject(panel)
+
+    text:Center()
+end
+
+function love.update(dt)
+    loveframes.update(dt)
+end
+
+function love.draw()
+    loveframes.draw()
+end
+
+function love.mousepressed(x, y, button)
+    loveframes.mousepressed(x, y, button)
+end
+
+function love.mousereleased(x, y, button)
+    loveframes.mousereleased(x, y, button)
+end
 ```
 
 # Event Callbacks
@@ -13,27 +43,6 @@ colcat:SetObject(panel)
 Called when the object is opened or closed 
 
 > Arguments passed: self [object]
-
-```lua
-local frame = loveframes.Create("frame")
-frame:SetName("Collapsible Category")
-frame:SetSize(500, 300)
-frame:CenterWithinArea(unpack(demo.centerarea))
-         
-local panel = loveframes.Create("panel")
-panel:SetHeight(230)
-     
-local text = loveframes.Create("text", panel)
-text:SetText("Collapsible Category")
-     
-local collapsiblecategory = loveframes.Create("collapsiblecategory", frame)
-collapsiblecategory:SetPos(5, 30)
-collapsiblecategory:SetSize(490, 265)
-collapsiblecategory:SetText("Category 1")
-collapsiblecategory:SetObject(panel)
-     
-text:Center()
-```
 
 # Methods
 ## SetText
