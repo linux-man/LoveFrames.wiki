@@ -1,4 +1,4 @@
-#Information
+# Information
 
 The frame object is a mouse-moveable object meant to serve as a base parent for other objects. It has a close button and can have a custom name. It also has a docking functionality that lets it dock onto other frame objects when being moved with the mouse.
 
@@ -205,7 +205,7 @@ Gets whether or not the object is dockable
 
 ```lua
 local dockable = object:GetDockable()
-```lua
+```
 
 ## SetDockZoneSize
 Sets the size of the object's dock zone
