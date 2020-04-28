@@ -64,6 +64,36 @@ panel:SetSkin("SKINNAME")
 
 Doing this will change the object's skin to the skin specified. It will also change all of the object's children's skins recursively.
 
+Skins properties (and names) are accessible at
+
+```lua
+loveframes.skins
+```
+ 
+Default skin fonts are
+
+```lua
+skin.controls.smallfont = love.graphics.newFont(11)
+skin.controls.imagebuttonfont = love.graphics.newFont(15)
+```
+
+If you want to change the skin font, you can modify skin.controls.smallfont and skin.controls.imagebuttonfont anytime.
+
+```lua
+-- Change fonts on active skin
+loveframes.GetActiveSkin().controls.smallfont = love.graphics.newFont( "Arial.ttf", 10)
+loveframes.GetActiveSkin().controls.imagebuttonfont = love.graphics.newFont( "Arial.ttf", 15)
+```
+
+```lua
+-- Change fonts on all registered skins
+for _, skin in pairs(loveframes.skins) do
+	skin.controls.smallfont = love.graphics.newFont( "Arial.ttf", 10)
+	skin.controls.imagebuttonfont = love.graphics.newFont( "Arial.ttf", 15)
+end
+```
+
+
 # Drawing Functions
 A list of all skin drawing functions:
 
