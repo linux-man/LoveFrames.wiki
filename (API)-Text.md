@@ -104,6 +104,17 @@ Text with a
 object:SetText(text)
 ```
 
+# Text Font
+
+For those who need a fully Unicode compatible font, there is a directive (undocumented) to define a global Text Object Font.
+
+After this line, every created Text Object will use the defined font:
+
+```lua
+loveframes.GetActiveSkin().directives.text_default_font = love.graphics.newFont( "Arial.ttf", 12)
+```
+See [Skins (Usage)](../Skins-(Usage)#using-skins) for more Fonts definitions.
+
 # Methods
 ## SetText
 Sets the object's text 
