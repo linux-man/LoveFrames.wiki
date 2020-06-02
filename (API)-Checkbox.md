@@ -50,6 +50,13 @@ Gets whether the object is checked or not
 local checked = object:GetChecked()
 ```
 
+## SetFont
+Sets the object's font
+
+```lua
+object:SetFont(font[font])
+```
+
 ## GetFont
 Gets the object's font 
 
