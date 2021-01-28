@@ -167,7 +167,7 @@ local visible = object:GetVisble()
 ```
 
 ## SetParent
-Sets the object's parent
+Sets the object's parent (only Frames, Panels and Lists can be parents)
 ```lua
 object:SetParent(parent[object])
 ```
