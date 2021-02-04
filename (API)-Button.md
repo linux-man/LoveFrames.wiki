@@ -50,7 +50,7 @@ end
 ```
 
 # Methods
-SetText
+## SetText
 Sets the object's text
 
 ```lua
@@ -96,6 +96,21 @@ Gets whether or not the object is enabled
 
 ```lua
 local enabled = object:GetEnabled()
+```
+## SetFont
+Sets the object's font
+
+```lua
+object:SetFont(font[font])
+```
+
+## GetFont
+Gets the object's font 
+
+> Returns 1 value: font [font]
+
+```lua
+local font = object:GetFont()
 ```
 ## More Info
 For an example of Button Group and Buttons with image (not Image Button) see https://github.com/linux-man/LoveFrames/blob/master/demo/examples/buttongroup.lua
