@@ -27,6 +27,7 @@ Now you will need to add a few Löve Frames functions to your LÖVE callbacks. O
  * `loveframes.mousereleased(x, y, button)`
  * `loveframes.keypressed(key, unicode)`
  * `loveframes.keyreleased(key)`
+ * `loveframes.textinput(text)` (optional)
 
 Now your main callbacks should look something like this:
 
