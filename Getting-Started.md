@@ -74,9 +74,19 @@ end
 function love.keyreleased(key)
  
     -- your code
- 
+
     loveframes.keyreleased(key)
  
+end
+
+-- Used by text input object
+
+function love.textinput(text)
+
+    -- your code
+
+    loveframes.textinput(text)
+
 end
 ```
 
