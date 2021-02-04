@@ -52,8 +52,8 @@ function love.mousereleased(x, y, button)
     loveframes.mousereleased(x, y, button)
 end
 
-function love.keypressed(key, unicode)
-    loveframes.keypressed(key, unicode)
+function love.keypressed(key, scancode, isrepeat)
+    loveframes.keypressed(key, isrepeat)
 end
 
 function love.keyreleased(key)
