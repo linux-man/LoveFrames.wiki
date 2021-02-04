@@ -39,8 +39,9 @@ end
 ```
 
 # Event Callbacks
-## OnClick - Called every time the object is clicked 
-- Arguments passed: self [object], mouse x [number], mouse y [number]
+## OnClick 
+Called every time the object is clicked 
+> Arguments passed: self [object], mouse x [number], mouse y [number]
 
 ```lua
 local button = loveframes.Create("button")
