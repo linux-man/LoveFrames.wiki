@@ -25,7 +25,7 @@ Now you will need to add a few Löve Frames functions to your LÖVE callbacks. O
  * `loveframes.draw()`
  * `loveframes.mousepressed(x, y, button)`
  * `loveframes.mousereleased(x, y, button)`
- * `loveframes.keypressed(key, unicode)`
+ * `loveframes.keypressed(key, isrepeat)`
  * `loveframes.keyreleased(key)`
  * `loveframes.textinput(text)` (optional)
 
@@ -64,11 +64,11 @@ function love.mousereleased(x, y, button)
  
 end
  
-function love.keypressed(key, unicode)
+function love.keypressed(key, scancode, isrepeat)
  
     -- your code
  
-    loveframes.keypressed(key, unicode)
+    loveframes.keypressed(key, isrepeat)
  
 end
  
