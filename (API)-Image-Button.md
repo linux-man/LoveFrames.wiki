@@ -77,7 +77,7 @@ Gets whether or not the object is clickable
 
 ```lua
 local clickable = object:GetClickable()
-``
+```
 
 ## SetEnabled
 Sets whether or not the object is enabled
@@ -95,6 +95,21 @@ Gets whether or not the object is enabled
 local enabled = object:GetEnabled()
 ```
 
+## SetFont
+Sets the object's font
+
+```lua
+object:SetFont(font[font])
+```
+
+## GetFont
+Gets the object's font 
+
+> Returns 1 value: font [font]
+
+```lua
+local font = object:GetFont()
+```
 ## SetImage
 Sets the object's image
 
