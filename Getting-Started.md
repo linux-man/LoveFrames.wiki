@@ -127,7 +127,7 @@ local button2 = loveframes.Create("button")
 button2:SetParent(parentframe)
 button2:SetPos(5, 35)
 ```
-**Only Frames, Panels and Lists can be parents. Other objects - as Collapsible Category - has other way of "parenting".**
+**Only Frames, Panels and Lists can be parents. Other objects - as Collapsible Category - have other way of "parenting".**
 
 # Using the State System
 Löve Frames has a built-in state system that allows the developer to restrict object activity to certain states. For example, if you have a game with a mainmenu state, and you want to create a frame that will only be shown during that state, you could do something like this:
@@ -145,4 +145,17 @@ The above code would set Löve Frames's state to `mainmenu` and create a frame o
 
 ```lua
 loveframes.SetState("none")
+```
+
+Optionally, you can define callback functions to manage states events:
+```lua
+loveframes.SetStateOnOpenCallback("mainmenu", stateOnOpen)
+loveframes.SetStateOnCloseCallback("mainmenu", stateOnClose)
+
+stateOnClose = function(currentState, newState)
+	print("Closing "..currentState.." before opening "..newState)
+end
+stateOnOpen = function(currentState, oldState)
+	print("Opening "..currentState.." after closing "..oldState)
+end
 ```
