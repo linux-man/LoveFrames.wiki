@@ -147,7 +147,7 @@ The above code would set Löve Frames's state to `mainmenu` and create a frame o
 loveframes.SetState("none")
 ```
 
-Optionally, you can define callback functions to manage states events:
+Optionally, you can define callback functions to manage state events:
 ```lua
 loveframes.SetStateOnOpenCallback("mainmenu", stateOnOpen)
 loveframes.SetStateOnCloseCallback("mainmenu", stateOnClose)
