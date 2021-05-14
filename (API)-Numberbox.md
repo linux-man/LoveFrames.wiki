@@ -48,7 +48,7 @@ end
 Sets the object's value
 
 ```lua
-object:SetText(value[number])
+object:SetValue(value[number])
 ```
 
 ## GetValue
@@ -57,7 +57,7 @@ Gets the object's value
 > Returns 1 value: value [number]
 
 ```lua
-local value = object:GetText()
+local value = object:GetValue()
 ```
 
 ## SetIncreaseAmount
