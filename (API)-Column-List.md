@@ -304,5 +304,5 @@ object:SetRowsFont(font[font])
 Sets the font of the row with the provided id.
 
 ```lua
-object:SetRowFont(font[font], id[number])
+object:SetRowFont(font[font], rowid[number])
 ```
