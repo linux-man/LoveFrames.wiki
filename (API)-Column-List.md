@@ -292,3 +292,17 @@ Sets the object's height to the combined height of its children. If max is speci
 ```lua
 object:SizeToChildren(max[number])
 ```
+
+## SetRowsFont
+Sets the font of the rows.
+
+```lua
+object:SetRowsFont(font[font])
+```
+
+## SetRowFont
+Sets the font of the row with the provided id.
+
+```lua
+object:SetRowFont(font[font], id[number])
+```
