@@ -111,6 +111,14 @@ Gets the object's current choice
 ```lua
 local value = object:GetValue()
 ```
+## GetChoiceIndex
+Gets the object's current choice index
+
+> Returns 1 value: choice [number]
+
+```lua
+local choice = object:GetChoiceIndex()
+```
 
 ## SetText
 Sets the object's text
