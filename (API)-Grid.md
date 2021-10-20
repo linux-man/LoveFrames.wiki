@@ -13,15 +13,25 @@ function love.load()
     grid:SetCellHeight(25)
     grid:SetCellPadding(5)
     grid:SetItemAutoSize(true)
+    grid:ColSpanAt(1, 1, 2)
+    grid:RowSpanAt(1, 1, 2)
 
     local id = 1
 
+    local button = loveframes.Create("button")
+    button:SetSize(15, 15)
+    button:SetText(id)
+    grid:AddItem(button, 1, 1)
+    id = id + 1
+
     for i=1, 5 do
         for n=1, 5 do
-            local button = loveframes.Create("button")
-            button:SetSize(15, 15)
-            button:SetText(id)
-            grid:AddItem(button, i, n)
+            if (i > 2 or n > 2) then
+                local button = loveframes.Create("button")
+                button:SetSize(15, 15)
+                button:SetText(id)
+                grid:AddItem(button, i, n)
+            end
             id = id + 1
         end
     end
@@ -52,7 +62,7 @@ The grid object has no unique event callbacks.
 Adds an item to the object
 
 ```lua
-object:AddItem(object[object], row[number], column[number])
+object:AddItem(object[object], row[number], column[number], align['left', 'center', 'right'])
 ```
 
 ## GetItem
@@ -174,4 +184,16 @@ Gets the padding of the object's cells
 
 ```lua
 local cellpadding = object:GetCellPadding()
+```
+## ColSpanAt
+Expands the size of the column at position
+
+```lua
+object:ColSpanAt(row[number], col[number], size[number])
+```
+## RowSpanAt
+Expands the size of the row at position
+
+```lua
+object:RowSpanAt(row[number], col[number], size[number])
 ```
