@@ -21,7 +21,7 @@ function love.load()
     local button = loveframes.Create("button")
     button:SetSize(15, 15)
     button:SetText(id)
-    grid:AddItem(button, 1, 1)
+    grid:AddItem(button, 1, 1, 'center')
     id = id + 1
 
     for i=1, 5 do
