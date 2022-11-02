@@ -95,7 +95,7 @@ end
 Now that you have successfully installed Löve Frames, you can load Löve Frames by requiring it. Simply place this piece of code in your `love.load()` function in `main.lua` :
 
 ```lua
-require("path.to.loveframes")
+loveframes = require("path.to.loveframes")
 ```
 
 And then replace **path.to.loveframes** with the actual path that you have installed Löve Frames to. For example, `libraries.loveframes` or `libs.loveframes`. If you followed all of the steps above correctly, Löve Frames should now be loaded into your project when you launch it.
