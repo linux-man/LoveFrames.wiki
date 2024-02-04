@@ -113,7 +113,7 @@ After this line, every created Text Object will use the defined font:
 ```lua
 loveframes.GetActiveSkin().directives.text_default_font = love.graphics.newFont( "Arial.ttf", 12)
 ```
-See [Skins (Usage)](../Skins-(Usage)#using-skins) for more Fonts definitions.
+See [Skins (Usage)](../wiki/Skins-(Usage)#using-skins) for more Fonts definitions.
 
 # Methods
 ## SetText
