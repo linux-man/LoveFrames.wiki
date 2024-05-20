@@ -161,6 +161,9 @@ Removes an item from the list
 ```lua
 object:RemoveItem(item[object])
 ```
+```lua
+object:RemoveItem(index[integer])
+```
 
 ## CalculateSize
 Calculates the object's size 
