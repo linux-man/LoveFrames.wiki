@@ -132,10 +132,3 @@ A list of all skin drawing functions:
  * DrawLineNumbersPanel(object)
  * DrawNumberBox(object)
  * DrawGrid(object)
-
-# Third-Party Skins
-A list of skins for Love Frames created by third-party developers:
-
- * [Gray - by unek](https://github.com/UnekPL/loveframes-gray-theme)
- * [Dark - by unek](https://github.com/UnekPL/loveframes-dark-theme)
- * [Snap - by unek](https://github.com/unek/loveframes-snap-theme)
