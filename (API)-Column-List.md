@@ -236,19 +236,19 @@ Gets whether or not the object's rows can be selected
 local enabled = object:GetSelectionEnabled()
 ```
 
-## SetMultiselectionEnabled
+## SetMultiselectEnabled
 Sets whether or not multiple rows can be selected at the same time
 
 ```lua
-object:SetMultiselectionEnabled(enabled[boolean])
+object:SetMultiselectEnabled(enabled[boolean])
 ```
 
-## GetMultiselectionEnabled
+## GetMultiselectEnabled
 Gets whether or not multiple rows can be selected at the same time 
 > Returns 1 value: enabled [boolean]
 
 ```lua
-local enabled = object:GetMultiselectionEnabled()
+local enabled = object:GetMultiselectEnabled()
 ```
 
 ## RemoveColumn
